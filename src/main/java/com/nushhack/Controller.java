@@ -1,0 +1,10 @@
+package com.nushhack;
+
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class Controller {
+
+    //TODO finish this
+
+}
